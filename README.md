@@ -1,4 +1,4 @@
-# Java Quiz Platform (JDBC Edition — matches "Java GUI Based Projects" rubric)
+# Java Quiz Platform (
 
 A desktop quiz management and assessment application in **Core Java**
 (Swing UI, JDBC + embedded SQLite for storage, Java2D for charts).
